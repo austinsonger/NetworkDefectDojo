@@ -9,7 +9,7 @@ setup(
     description="Tool for managing vulnerability engagements",
     install_requires=[
         'defusedxml',
-        'Django==2.2.13',
+        'Django==4.2.26',
         'django-auditlog==0.4.0',
         'django-custom-field',
         'django-filter==1.0.4',
